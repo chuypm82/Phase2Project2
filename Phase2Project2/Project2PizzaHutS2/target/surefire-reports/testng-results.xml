@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-12-24T12:14:00 CST" name="Suite" finished-at="2025-12-24T12:14:34 CST" duration-ms="34318">
+    <groups>
+    </groups>
+    <test started-at="2025-12-24T12:14:00 CST" name="Test" finished-at="2025-12-24T12:14:34 CST" duration-ms="34318">
+      <class name="TestCases.pizzahut001">
+        <test-method is-config="true" signature="OpenBrowser()[pri:0, instance:TestCases.pizzahut001@1184ab05]" started-at="2025-12-24T12:14:00 CST" name="OpenBrowser" finished-at="2025-12-24T12:14:05 CST" duration-ms="5709" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- OpenBrowser -->
+        <test-method signature="testpizzahut001(java.lang.String,java.lang.String)[pri:0, instance:TestCases.pizzahut001@1184ab05]" started-at="2025-12-24T12:14:05 CST" name="testpizzahut001" finished-at="2025-12-24T12:14:34 CST" duration-ms="28433" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Lulu Mall, Bangalore]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[https://www.pizzahut.co.in/menu/deals]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testpizzahut001 -->
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:TestCases.pizzahut001@1184ab05]" started-at="2025-12-24T12:14:34 CST" name="closeBrowser" finished-at="2025-12-24T12:14:34 CST" duration-ms="144" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+      </class> <!-- TestCases.pizzahut001 -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite -->
+</testng-results>
